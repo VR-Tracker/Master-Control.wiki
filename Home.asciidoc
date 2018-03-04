@@ -1,1 +1,2 @@
-Welcome to the Master-Control wiki!
+The Master-Control is the interface that will help you to get informations from our system. 
+It will also help you to calibrate the system, and set different parameters of the system (orientation offset, boundaries, ...)
