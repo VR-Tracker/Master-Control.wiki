@@ -30,3 +30,11 @@ Make sure that each point you are using for the calibration is seen by at least 
 Once you have entered all the points, click on the button “Enter Calibration View”.
 
 ## 5. Calibration view
+
+It indicates the next calibration point where you have to place the calibration Tag, and give you information on how the calibration is going.
+For each calibration point you can use 3 options :
+
+* Click on the calibrate button
+* Use the Space Bar
+* Click on the side button of the Tag (For the first version of the system, the button may not be that easy to use)
+
