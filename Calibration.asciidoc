@@ -6,8 +6,8 @@ On the calibration page, you have an info bar that is providing the current conn
 
 For the calibration, you have to select which one you want to calibrate, on "Choose the Cameras to Calibrate" you can select the different cameras that you want to calibrate. Once selected, the line will turn yellow, and you should be able to see a yellow light on the camera to show you which one you have selected.
 
-There is 3 different buttons on the calibration page: 
-* "Validate Camera Selection", which is the current calibration phase. 
-* "Auto calibration", which is currently in development, and will be coming soon... :)
-* "Next calibration", which is also under development and link to the auto calibration, will be released in a near future
+There are 3 different buttons on the calibration page: 
+ * *Validate Camera Selection*, which is the current calibration phase. 
+ * *Auto calibration*, which is currently in development, and will be coming soon... :)
+ * *Next calibration*, which is also under development and link to the auto calibration, will be released in a near future
 
