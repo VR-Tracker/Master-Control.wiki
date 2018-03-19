@@ -9,5 +9,5 @@ You have **3 different pages** in the Master Control:
 
 And **2 different tabs**:
 
-* Report a bug, please use it to report any bug that you encounter with the system, it will send us some information on your system and help us provide you assistance. 
-* Ask assistance, should send us a notification that you currently need help, we should reach back to you very quickly
+* [Report a Bug](https://vrtracker.xyz/bug-report/), please use it to report any bug that you encounter with the system, it will send us some information on your system and help us provide you assistance. 
+* Ask assistance, should send us a notification that you currently need help, we should reach back to you very quickly. *This function is currently in beta testing.*
