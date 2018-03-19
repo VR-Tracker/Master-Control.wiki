@@ -12,5 +12,5 @@ You can see each Tag and their position on the Visualizer, when you mouse go ove
 ![Visualizer](images/Visualizer.png "Visualizer")
 
 _**NB:**_ The visualizer is just a quick tool to see if you can retrieve position from the system. *visualization.js* file can be a start to implement a User in Javascript.
-There is currently some bugs on the display of the Tags position, it doesn't erase all the previous position, but as said before, this tool is just used to take a quick look at the calibration. 
+There is currently some bugs on the display of the Tags position, it doesn't erase all the previous positions, but as said before, this tool is just used to take a quick look at the calibration. 
 
