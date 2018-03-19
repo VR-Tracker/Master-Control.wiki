@@ -1,5 +1,3 @@
-## The Calibration Page
-
 This page describe the different elements that you have on the calibration page. To know more about how the calibration is done, you can check this page: https://vrtracker.xyz/calibration-2/
 
 ## 1. Turn on your system
