@@ -2,7 +2,7 @@ The dashboard is the page where you will find all the information of the system:
 
 ## Software version
 The software version of each element of the system, so that you can now if your system is up-to-date. By clicking on the ["Check updates" button](https://vrtracker.xyz/documentation), you will be redirected to our website on a specific page describing how which are the latest version and what are the latest features added.
-![dashboard updates](images/softwareUpdates.png "Dashboard updates description")
+![Software version](images/softwareVersion.png "Software version description")
 
 ## General Information
 You will be able to see if have successfully connected to the Gateway. It will display a green bar when connected.
@@ -12,6 +12,16 @@ If the connection has failed, you will be able to click on *help*, to be redirec
 
 You have also the information on how many devices you have currently connected to the gateway
 ![number of devices](images/GeneralInfo.png "Number of devices")
+
+The **Camera Settings** is composed of two parts. On the left side, you have a canvas, that will display snapshots of what the camera is currently seeing. To do so, you have to click on the *Take a Snapshot* on the right side.
+On the right side, you have different options that you can modify to updates the camera's settings:
+* The *Activation button*, will help you disable the camera, if you find need to, when having a camera not correctly calibrated for example.
+* The *Detection Settings*, are what will adjust the camera to have the optimal detection:
+** Sensivity, is a value between *0 and 255*, used to adjust the level of detection for your camera 
+** Min Blob size, is a value between *0 and 200*, used to select the minimum size of blob, it will help you to remove interferences.
+** Max Blob size, is a value between *10 and 2000*, used to select the maximum size of blob, it will help you to adjust the minimal distance you want from the cameras.
+** Gain, is a value between *0 and 100*, used to adjust the sensibility of the camera.
+** Max Blob size, is a value between *10 and 2000*, used to select the maximum size of blob, it will help you to adjust the minimal distance you want from the cameras.
 
 
 ## The Different network elements
