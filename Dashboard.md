@@ -34,7 +34,7 @@ When you click on a camera, you will see the corresponding case turning yellow.
 The camera should also display a yellow light, if it's not currently tracking a tag. **The red light** on the camera means that it is currently tracking something. If you have no tag turned on, it means that your cameras are currently seeing interferences.
 ![Selected Camera](images/SelectedCamera.png "Selected Camera")
 
-When the camera is selected, you should see the **Camera Settings* displayed as below
+When the camera is selected, you should see the *Camera Settings* displayed as below
 ![Camera Settings](images/CameraSettings.png "Camera Settings")
 
 The **Camera Settings** is composed of two parts. On the left side, you have a canvas, that will display snapshots of what the camera is currently seeing. To do so, you have to click on the *Take a Snapshot* on the right side.
@@ -49,7 +49,7 @@ On the right side, you have different options that you can modify to updates the
 
 ![Snapshot Example](images/Snapshot.png "Snapshot Example")
 
-And you have two buttons, one for taking a snapshot, and the other one to save the settings that you have set for the camera. Don't forget to **save** the settings for the camera, otherwise you will lose them.
+And you have two buttons, one for taking a snapshot, and the other one to save the settings that you have set for the camera. Don't forget to **save the settings for the camera, otherwise you will lose them**.
 
 ### Tags
 The Tag is the element that the cameras track, you will be able to see different information on each tag in this section.
