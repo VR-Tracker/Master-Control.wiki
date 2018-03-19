@@ -43,11 +43,11 @@ On the right side, you have different options that you can modify to updates the
 * The *Activation button*, will help you disable the camera, if you find need to, when having a camera not correctly calibrated for example.
 * The *Detection Settings*, are what will adjust the camera to have the optimal detection:
 
-** Sensivity, is a value between *0 and 255*, used to adjust the level of detection for your camera 
-** Min Blob size, is a value between *0 and 200*, used to select the minimum size of blob, it will help you to remove interferences.
-** Max Blob size, is a value between *10 and 2000*, used to select the maximum size of blob, it will help you to adjust the minimal distance you want from the cameras.
-** Gain, is a value between *0 and 100*, used to adjust the sensibility of the camera.
-** Max Blob size, is a value between *10 and 2000*, used to select the maximum size of blob, it will help you to adjust the minimal distance you want from the cameras.
+* * Sensivity, is a value between *0 and 255*, used to adjust the level of detection for your camera 
+* * Min Blob size, is a value between *0 and 200*, used to select the minimum size of blob, it will help you to remove interferences.
+* * Max Blob size, is a value between *10 and 2000*, used to select the maximum size of blob, it will help you to adjust the minimal distance you want from the cameras.
+* * Gain, is a value between *0 and 100*, used to adjust the sensibility of the camera.
+* * Max Blob size, is a value between *10 and 2000*, used to select the maximum size of blob, it will help you to adjust the minimal distance you want from the cameras.
 
 
 * You can set the limit of the user area, by simply updating the value in the bottom of this page and save it. It will automatically resize the boundaries in the Unity Plugin
