@@ -7,6 +7,8 @@ You have **3 different pages** in the Master Control:
 * [Calibration](https://github.com/VR-Tracker/Master-Control/wiki/Calibration), is what you need to use to calibrate the system. The calibration is necessary to get any position from the system. Follow the instruction on the page to go through the calibration
 * [Visualizer](https://github.com/VR-Tracker/Master-Control/wiki/Visualizer), gives you a tool to check rapidly if your calibration is good or not. 
 
+For the Dashboard, and the Calibration pages, if you do not see all the devices, try first to **refresh** your page on your browser. We will correct that on the next updates. 
+
 And **2 different tabs**:
 
 * [Report a Bug](https://vrtracker.xyz/bug-report/), please use it to report any bug that you encounter with the system, it will send us some information on your system and help us provide you assistance. 
